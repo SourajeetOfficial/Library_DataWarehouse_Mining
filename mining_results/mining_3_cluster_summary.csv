@@ -1,0 +1,5 @@
+cluster,total_borrows,avg_days_borrowed,late_count,total_late_fees,avg_renewals
+0,3.05,28.51,2.67,23.0,1.48
+1,2.9,16.27,1.5,8.98,0.7
+2,7.88,27.83,6.82,55.59,1.01
+3,5.81,25.24,4.14,34.43,0.94

@@ -1,0 +1,101 @@
+member_id,member_name,age_group,membership_type,total_borrows,avg_days_borrowed,late_count,total_late_fees,avg_renewals,cluster
+1,Gerald Williams,Adult (18-35),Senior,2,30.0,2,16.0,1.5,0
+2,Danielle Smith,Middle Age (36-55),Basic,3,12.0,1,4.0,0.0,1
+3,Jeffery Horne,Senior (56+),Premium,5,26.6,4,34.5,0.6,3
+4,Kayla Moyer,Child (5-12),Student,4,28.75,4,29.5,2.0,0
+5,Susan Hampton MD,Senior (56+),Premium,6,23.666666666666668,4,36.0,0.5,3
+6,Julian King,Adult (18-35),Premium,5,27.4,4,35.5,1.2,3
+7,Kevin Parks,Senior (56+),Basic,6,24.166666666666668,5,33.0,0.6666666666666666,3
+8,Christian Davis,Adult (18-35),Senior,7,23.571428571428573,5,40.0,1.1428571428571428,3
+9,Amy Sheppard,Child (5-12),Student,8,26.625,6,59.5,1.125,2
+10,Sarah Williams,Teen (13-17),Basic,5,24.4,3,28.5,1.0,3
+11,Patricia Atkinson,Senior (56+),Basic,9,28.22222222222222,8,65.5,1.3333333333333333,2
+12,Douglas Murray,Middle Age (36-55),Basic,3,16.666666666666668,1,13.5,0.3333333333333333,1
+13,Joel Smith,Teen (13-17),Premium,2,6.5,0,0.0,1.0,1
+14,Cody Cruz,Senior (56+),Premium,2,30.5,2,16.5,2.0,0
+15,Lisa Johnson,Senior (56+),Senior,3,30.333333333333332,3,24.5,2.0,0
+16,Mr. Edward Jones MD,Senior (56+),Premium,4,28.0,3,28.5,1.5,0
+17,Andrew Riley,Middle Age (36-55),Student,3,23.0,3,13.5,1.6666666666666667,0
+18,Melissa Nguyen,Senior (56+),Senior,10,20.1,5,44.5,0.8,2
+19,Laurie Johnson,Teen (13-17),Premium,7,22.142857142857142,6,35.0,1.0,3
+20,Autumn Young,Adult (18-35),Basic,6,29.5,6,46.5,0.6666666666666666,2
+21,Jeremy Cabrera,Senior (56+),Premium,6,33.666666666666664,6,59.0,1.1666666666666667,2
+22,Patrick Montgomery,Teen (13-17),Basic,2,24.0,1,12.0,1.5,0
+23,Brenda Clark,Child (5-12),Premium,8,25.25,7,47.0,1.375,2
+24,Megan Snyder,Child (5-12),Student,7,29.285714285714285,7,53.5,1.0,2
+25,Kristin Mccarthy,Senior (56+),Premium,4,28.75,3,35.0,1.25,0
+26,Thomas Lopez,Middle Age (36-55),Premium,1,27.0,1,6.5,2.0,0
+27,Jessica Gutierrez,Teen (13-17),Senior,4,14.0,2,9.5,1.0,1
+28,Anthony Lee,Middle Age (36-55),Senior,4,22.5,2,22.0,0.5,1
+29,Daniel Russell,Child (5-12),Basic,5,25.2,4,31.0,1.2,3
+30,Anna Tate,Adult (18-35),Senior,3,31.0,3,25.5,1.0,0
+31,Kaitlin Mitchell,Middle Age (36-55),Basic,6,26.666666666666668,5,41.0,0.6666666666666666,3
+32,Allison Torres,Child (5-12),Senior,9,18.77777777777778,4,34.5,1.4444444444444444,3
+33,Donna Baker,Child (5-12),Premium,6,26.0,5,42.0,0.8333333333333334,3
+34,Michelle Carson,Teen (13-17),Senior,3,23.666666666666668,2,14.5,1.0,1
+35,Crystal Lee,Middle Age (36-55),Premium,5,29.2,4,38.5,1.2,3
+36,Mrs. Nichole Eaton,Middle Age (36-55),Premium,6,33.5,6,58.5,0.6666666666666666,2
+37,Tracy Swanson,Middle Age (36-55),Basic,9,24.0,6,59.5,1.3333333333333333,2
+38,Michelle Rose,Senior (56+),Basic,11,13.181818181818182,4,17.5,1.0,3
+39,Caitlin Kim,Teen (13-17),Premium,11,22.818181818181817,8,54.5,1.0,2
+40,Rachel Mcdonald,Middle Age (36-55),Senior,3,21.0,2,16.5,0.3333333333333333,1
+41,Courtney Evans,Middle Age (36-55),Basic,6,25.0,4,38.0,1.5,3
+42,Jordan Rodriguez,Middle Age (36-55),Basic,5,21.6,3,27.5,0.8,3
+43,Gina Chapman,Adult (18-35),Senior,7,20.0,4,27.0,1.0,3
+44,Melanie Cook,Middle Age (36-55),Senior,1,30.0,1,8.0,1.0,0
+45,Keith Woods,Teen (13-17),Student,5,27.0,4,33.0,1.6,0
+46,Jason Lane,Child (5-12),Basic,4,31.75,4,35.5,1.0,3
+47,Patrick Barnett,Child (5-12),Basic,1,17.0,1,1.5,0.0,1
+48,Kelsey Wagner,Middle Age (36-55),Premium,6,26.166666666666668,5,40.0,1.1666666666666667,3
+49,Seth Blanchard,Senior (56+),Basic,6,23.833333333333332,4,38.5,1.3333333333333333,3
+50,Brittney Perry,Child (5-12),Basic,5,26.4,4,36.5,1.4,3
+51,Dustin Vega,Middle Age (36-55),Basic,2,21.0,1,13.0,1.0,1
+52,Rhonda Mason,Teen (13-17),Basic,7,29.0,7,52.5,1.0,2
+53,Joseph Harper,Child (5-12),Senior,7,24.714285714285715,6,42.5,1.5714285714285714,2
+54,Alexis Lopez,Senior (56+),Student,3,20.333333333333332,3,9.5,0.6666666666666666,1
+55,Susan Fisher,Teen (13-17),Student,3,26.0,2,21.5,1.6666666666666667,0
+56,Daniel Williams,Adult (18-35),Senior,2,10.0,0,0.0,0.5,1
+57,Emily Wilson,Adult (18-35),Senior,2,26.5,2,12.5,1.0,0
+58,Tracey Rodriguez,Child (5-12),Basic,7,18.0,4,19.5,1.2857142857142858,3
+59,Stephen Perez,Senior (56+),Basic,4,33.5,4,39.0,0.0,3
+60,Kayla Rodriguez,Senior (56+),Premium,6,27.833333333333332,5,47.5,1.0,3
+61,Amy Larson,Adult (18-35),Premium,6,23.5,4,34.0,1.0,3
+62,Nathaniel Bishop,Child (5-12),Premium,2,10.0,1,2.0,0.5,1
+63,Heather Hodges,Adult (18-35),Premium,6,34.5,6,61.5,0.3333333333333333,2
+64,Mark Hughes,Senior (56+),Student,4,24.0,3,25.0,1.5,0
+65,Kendra Davies,Senior (56+),Basic,9,18.77777777777778,5,35.5,0.6666666666666666,3
+66,Pamela Smith,Adult (18-35),Basic,2,19.5,2,5.5,1.0,1
+67,Catherine Bradley,Adult (18-35),Basic,3,16.333333333333332,2,8.5,0.6666666666666666,1
+68,Eric Gregory,Senior (56+),Premium,4,31.75,4,35.5,1.0,3
+69,Tracy Rodriguez,Adult (18-35),Premium,7,23.142857142857142,5,35.0,0.7142857142857143,3
+70,Melinda Pena,Teen (13-17),Student,5,30.2,4,47.0,0.6,3
+71,Michael Davis,Middle Age (36-55),Student,4,32.0,3,36.0,0.5,3
+72,Danny Lopez,Child (5-12),Senior,10,30.0,10,80.0,1.1,2
+73,Christopher Bates,Child (5-12),Basic,4,31.5,4,35.0,0.25,3
+74,Jeremy Romero,Teen (13-17),Student,4,35.25,4,42.5,0.5,3
+75,Frank Miller,Middle Age (36-55),Senior,9,23.555555555555557,8,43.0,0.7777777777777778,2
+76,Ernest Stephenson,Child (5-12),Basic,6,24.833333333333332,4,38.0,1.0,3
+77,Gary Fleming,Teen (13-17),Basic,4,20.75,3,18.5,1.0,1
+78,Kevin Singh,Senior (56+),Premium,5,19.4,3,19.0,0.4,1
+79,Nichole Marshall,Teen (13-17),Basic,7,27.142857142857142,6,48.5,0.8571428571428571,2
+80,Michael Bowen,Adult (18-35),Basic,4,29.25,3,33.0,1.5,0
+81,Cynthia Perez,Teen (13-17),Premium,3,15.666666666666666,1,8.5,0.6666666666666666,1
+82,Steven Le,Adult (18-35),Senior,8,31.25,8,69.0,1.0,2
+83,William Dalton,Teen (13-17),Premium,8,14.375,3,14.0,1.375,3
+84,Nicholas Pierce,Teen (13-17),Senior,7,25.571428571428573,5,46.5,1.0,3
+85,Jeffrey Wilson,Teen (13-17),Student,6,27.5,5,43.5,1.0,3
+86,Phillip Johnson,Teen (13-17),Student,3,11.666666666666666,1,4.5,1.3333333333333333,1
+87,David Garrett,Child (5-12),Senior,5,26.4,4,34.0,1.6,0
+88,Anthony King,Middle Age (36-55),Premium,4,30.0,4,32.0,0.75,3
+89,Caitlin Wong,Middle Age (36-55),Student,5,22.8,4,25.0,1.0,3
+90,Sean Austin,Teen (13-17),Premium,2,17.0,1,3.0,0.5,1
+91,Jennifer Stout,Teen (13-17),Senior,5,28.8,3,39.5,1.0,3
+92,Rebecca Mahoney,Adult (18-35),Basic,6,17.333333333333332,3,23.0,0.8333333333333334,3
+93,Jared Trujillo,Adult (18-35),Senior,2,34.0,2,20.0,1.5,0
+94,Tony Stevenson,Adult (18-35),Basic,3,33.666666666666664,3,29.5,1.0,0
+95,Melissa Brown,Adult (18-35),Premium,4,10.5,1,6.0,1.5,1
+96,Jeffrey Garcia,Adult (18-35),Basic,4,34.5,4,41.0,1.25,0
+97,Debra Harrell,Senior (56+),Senior,5,25.8,4,32.5,1.4,3
+98,Alexandra Knight,Adult (18-35),Senior,6,18.833333333333332,4,17.5,1.0,3
+99,Angel Hughes,Senior (56+),Basic,4,33.0,4,38.0,1.0,3
+100,Pam Baker,Senior (56+),Premium,3,26.0,3,18.0,1.0,0

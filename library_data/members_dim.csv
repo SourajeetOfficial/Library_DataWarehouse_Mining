@@ -1,0 +1,101 @@
+member_id,member_name,age_group,membership_type,location,registration_date
+1,Gerald Williams,Adult (18-35),Senior,Suburb North,2021-05-28
+2,Danielle Smith,Middle Age (36-55),Basic,Suburb South,2024-10-30
+3,Jeffery Horne,Senior (56+),Premium,Suburb West,2021-09-27
+4,Kayla Moyer,Child (5-12),Student,Suburb West,2020-12-07
+5,Susan Hampton MD,Senior (56+),Premium,Suburb North,2023-06-19
+6,Julian King,Adult (18-35),Premium,Suburb West,2024-04-27
+7,Kevin Parks,Senior (56+),Basic,Suburb West,2025-07-30
+8,Christian Davis,Adult (18-35),Senior,Downtown,2024-08-31
+9,Amy Sheppard,Child (5-12),Student,Suburb South,2021-09-10
+10,Sarah Williams,Teen (13-17),Basic,Suburb North,2024-03-15
+11,Patricia Atkinson,Senior (56+),Basic,Downtown,2022-01-07
+12,Douglas Murray,Middle Age (36-55),Basic,Suburb West,2022-08-28
+13,Joel Smith,Teen (13-17),Premium,Suburb East,2022-04-27
+14,Cody Cruz,Senior (56+),Premium,Suburb South,2023-02-12
+15,Lisa Johnson,Senior (56+),Senior,Suburb North,2025-05-29
+16,Mr. Edward Jones MD,Senior (56+),Premium,Suburb South,2020-11-23
+17,Andrew Riley,Middle Age (36-55),Student,Suburb East,2024-04-06
+18,Melissa Nguyen,Senior (56+),Senior,Downtown,2022-12-04
+19,Laurie Johnson,Teen (13-17),Premium,Downtown,2020-12-19
+20,Autumn Young,Adult (18-35),Basic,Suburb West,2021-01-15
+21,Jeremy Cabrera,Senior (56+),Premium,Suburb West,2021-08-21
+22,Patrick Montgomery,Teen (13-17),Basic,Downtown,2022-07-03
+23,Brenda Clark,Child (5-12),Premium,Downtown,2024-03-20
+24,Megan Snyder,Child (5-12),Student,Downtown,2023-06-20
+25,Kristin Mccarthy,Senior (56+),Premium,Suburb South,2021-08-26
+26,Thomas Lopez,Middle Age (36-55),Premium,Suburb West,2021-11-17
+27,Jessica Gutierrez,Teen (13-17),Senior,Suburb North,2021-04-07
+28,Anthony Lee,Middle Age (36-55),Senior,Suburb North,2021-09-21
+29,Daniel Russell,Child (5-12),Basic,Suburb East,2024-02-25
+30,Anna Tate,Adult (18-35),Senior,Suburb East,2023-12-25
+31,Kaitlin Mitchell,Middle Age (36-55),Basic,Downtown,2022-11-30
+32,Allison Torres,Child (5-12),Senior,Suburb South,2020-12-17
+33,Donna Baker,Child (5-12),Premium,Suburb North,2023-08-07
+34,Michelle Carson,Teen (13-17),Senior,Suburb North,2021-11-25
+35,Crystal Lee,Middle Age (36-55),Premium,Suburb South,2025-01-18
+36,Mrs. Nichole Eaton,Middle Age (36-55),Premium,Downtown,2025-04-26
+37,Tracy Swanson,Middle Age (36-55),Basic,Downtown,2020-12-02
+38,Michelle Rose,Senior (56+),Basic,Downtown,2024-02-05
+39,Caitlin Kim,Teen (13-17),Premium,Suburb East,2022-02-03
+40,Rachel Mcdonald,Middle Age (36-55),Senior,Suburb North,2025-08-14
+41,Courtney Evans,Middle Age (36-55),Basic,Suburb North,2024-09-13
+42,Jordan Rodriguez,Middle Age (36-55),Basic,Suburb East,2022-07-20
+43,Gina Chapman,Adult (18-35),Senior,Suburb South,2021-08-22
+44,Melanie Cook,Middle Age (36-55),Senior,Suburb North,2025-05-08
+45,Keith Woods,Teen (13-17),Student,Suburb North,2024-08-28
+46,Jason Lane,Child (5-12),Basic,Suburb South,2021-05-16
+47,Patrick Barnett,Child (5-12),Basic,Suburb West,2024-05-05
+48,Kelsey Wagner,Middle Age (36-55),Premium,Downtown,2024-09-15
+49,Seth Blanchard,Senior (56+),Basic,Suburb North,2024-09-21
+50,Brittney Perry,Child (5-12),Basic,Suburb North,2025-05-25
+51,Dustin Vega,Middle Age (36-55),Basic,Suburb West,2024-01-29
+52,Rhonda Mason,Teen (13-17),Basic,Suburb West,2023-09-03
+53,Joseph Harper,Child (5-12),Senior,Suburb West,2021-08-13
+54,Alexis Lopez,Senior (56+),Student,Suburb South,2021-07-25
+55,Susan Fisher,Teen (13-17),Student,Suburb North,2020-11-21
+56,Daniel Williams,Adult (18-35),Senior,Suburb North,2023-03-17
+57,Emily Wilson,Adult (18-35),Senior,Suburb South,2023-10-10
+58,Tracey Rodriguez,Child (5-12),Basic,Suburb East,2023-04-30
+59,Stephen Perez,Senior (56+),Basic,Downtown,2024-10-16
+60,Kayla Rodriguez,Senior (56+),Premium,Suburb West,2021-07-26
+61,Amy Larson,Adult (18-35),Premium,Suburb South,2024-02-24
+62,Nathaniel Bishop,Child (5-12),Premium,Suburb South,2024-12-07
+63,Heather Hodges,Adult (18-35),Premium,Suburb East,2024-10-07
+64,Mark Hughes,Senior (56+),Student,Suburb West,2022-10-11
+65,Kendra Davies,Senior (56+),Basic,Suburb West,2021-11-30
+66,Pamela Smith,Adult (18-35),Basic,Suburb North,2022-10-22
+67,Catherine Bradley,Adult (18-35),Basic,Downtown,2024-08-27
+68,Eric Gregory,Senior (56+),Premium,Suburb South,2021-05-07
+69,Tracy Rodriguez,Adult (18-35),Premium,Suburb South,2022-08-29
+70,Melinda Pena,Teen (13-17),Student,Suburb West,2021-09-22
+71,Michael Davis,Middle Age (36-55),Student,Downtown,2022-03-04
+72,Danny Lopez,Child (5-12),Senior,Suburb South,2023-04-09
+73,Christopher Bates,Child (5-12),Basic,Suburb South,2024-12-14
+74,Jeremy Romero,Teen (13-17),Student,Suburb North,2023-07-09
+75,Frank Miller,Middle Age (36-55),Senior,Suburb West,2021-12-27
+76,Ernest Stephenson,Child (5-12),Basic,Downtown,2024-02-03
+77,Gary Fleming,Teen (13-17),Basic,Suburb South,2020-11-21
+78,Kevin Singh,Senior (56+),Premium,Suburb East,2023-11-05
+79,Nichole Marshall,Teen (13-17),Basic,Suburb South,2022-03-04
+80,Michael Bowen,Adult (18-35),Basic,Suburb South,2025-05-18
+81,Cynthia Perez,Teen (13-17),Premium,Downtown,2025-03-10
+82,Steven Le,Adult (18-35),Senior,Suburb West,2022-06-18
+83,William Dalton,Teen (13-17),Premium,Suburb North,2025-06-07
+84,Nicholas Pierce,Teen (13-17),Senior,Downtown,2023-05-13
+85,Jeffrey Wilson,Teen (13-17),Student,Suburb East,2023-04-21
+86,Phillip Johnson,Teen (13-17),Student,Suburb North,2022-09-11
+87,David Garrett,Child (5-12),Senior,Downtown,2021-04-09
+88,Anthony King,Middle Age (36-55),Premium,Suburb North,2023-09-14
+89,Caitlin Wong,Middle Age (36-55),Student,Suburb South,2023-06-14
+90,Sean Austin,Teen (13-17),Premium,Downtown,2021-12-05
+91,Jennifer Stout,Teen (13-17),Senior,Suburb South,2020-12-11
+92,Rebecca Mahoney,Adult (18-35),Basic,Suburb South,2024-05-19
+93,Jared Trujillo,Adult (18-35),Senior,Suburb West,2025-04-20
+94,Tony Stevenson,Adult (18-35),Basic,Downtown,2025-02-15
+95,Melissa Brown,Adult (18-35),Premium,Suburb West,2023-09-26
+96,Jeffrey Garcia,Adult (18-35),Basic,Downtown,2023-08-27
+97,Debra Harrell,Senior (56+),Senior,Suburb South,2024-09-09
+98,Alexandra Knight,Adult (18-35),Senior,Suburb West,2021-01-29
+99,Angel Hughes,Senior (56+),Basic,Suburb East,2021-02-01
+100,Pam Baker,Senior (56+),Premium,Suburb South,2022-12-31

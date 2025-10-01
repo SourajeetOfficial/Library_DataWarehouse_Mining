@@ -1,0 +1,7 @@
+category,total_borrows,late_returns,late_percentage,avg_late_days,total_fees_collected
+History,48,39,81.25,12.88,309.0
+Fiction,87,66,75.86,12.52,544.5
+Mystery,110,83,75.45,12.56,691.0
+Science,128,96,75.0,11.97,766.0
+Technology,41,30,73.17,11.44,234.5
+Children,86,62,72.09,11.83,508.5

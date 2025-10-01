@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - Optional (comment out if you want to include generated data)
+# library_data/
+# library_db/
+# olap_results/
+# mining_results/
+# visualizations/
+
+# Keep folders but ignore contents (alternative approach)
+# library_data/*.csv
+# library_db/*.db
+# olap_results/*.csv
+# mining_results/*.csv
+# visualizations/*.png
